@@ -61,7 +61,7 @@ PORT    SERVICE       BANNER
 
 ## ⚠️ Legal disclaimer
 
-This tool is for **educational purposes only**. Only scan systems you own or have explicit written permission to test. Unauthorized port scanning may be illegal in your country. For safe practice, use `127.0.0.1` or [scanme.nmap.org](http://scanme.nmap.org/), which Nmap's authors provide for testing.
+This tool is for **educational purposes only!**. Only scan systems you own or have explicit written permission to test. Unauthorized port scanning may be illegal in your country. For safe practice, use `127.0.0.1` or [scanme.nmap.org](http://scanme.nmap.org/), which Nmap's authors provide for testing.
 
 ## License
 
